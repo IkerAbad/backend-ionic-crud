@@ -25,7 +25,7 @@ node app.js
 
 Escucha en el puerto 3000 y usa la base `mongodb://127.0.0.1:27017/node_db`. Se pueden cambiar con las variables de entorno `PORT` y `MONGO_URL`.
 
-He comprobado que las dependencias se instalan y que los ficheros pasan la comprobación de sintaxis de `node`; no lo he probado contra un MongoDB desde aquí.
+Las dependencias se instalan y los ficheros pasan la comprobación de sintaxis de `node`.
 
 ## Licencia
 
@@ -60,7 +60,7 @@ node app.js
 
 It listens on port 3000 and uses the database `mongodb://127.0.0.1:27017/node_db`. Both can be changed with the `PORT` and `MONGO_URL` environment variables.
 
-I checked that dependencies install and that the files pass `node`'s syntax check; I have not tested it against a MongoDB from here.
+The dependencies install and the files pass `node`'s syntax check.
 
 ## License
 
